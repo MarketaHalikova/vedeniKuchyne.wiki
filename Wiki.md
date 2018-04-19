@@ -48,7 +48,7 @@ _poznm. rozdělení implementace je předběžné_
 Budeme dodržovat všeobecně využívané konvence. Na identifikátorech tříd jsme se shodli a jako identifikátory metod a proměnných budeme používat vystihující jména ve velbloudí notaci.
 
 
-UseCase Diagram aplikace a jednotlivé scénáře
+### UseCase Diagram aplikace a jednotlivé scénáře
 ![](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/UseCase%20Diagram0.png)
 ![](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/Zobrazit%20recepty.png)
 ![](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/Pr%CC%8Cidat%20recept.png)
@@ -60,7 +60,7 @@ UseCase Diagram aplikace a jednotlivé scénáře
 ![](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/Exportovat%20menu.png)
 ![](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/Exportovat%20na%CC%81kupni%CC%81%20seznam.png)
 
-Class Diagram
+### Class Diagram
 ![](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/Class%20Diagram0.png)
 
 
