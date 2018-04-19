@@ -1,10 +1,10 @@
 ## Semestrální úloha – Vedení kuchyně
 
-## _ Název:_ MaKitch
+## Název: MaKitch
  
 ![kuchař_logo.png](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/kuchar%CC%8C_logo.png)
 
-### _Tým:_ _Johanna Švugerová, Markéta Halíková, Martin Weisser_
+### Tým: Johanna Švugerová, Markéta Halíková, Martin Weisser
 
 ### Zadání úlohy:
 
