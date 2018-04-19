@@ -21,23 +21,23 @@ Všechny zmiňované funkcionality budou prováděny ve vyskakovacích oknech po
 
 ### Rozdělení práce:
 
-**Johanna Švugerová **
-UseCase Diagram – správa receptů
-Class Diagram – NakupniSeznam, Sklad
-UI návrh + imp – nabídkové menu
-Implementace - třídy NakupniSeznam, Sklad
+**Johanna Švugerová**
+* UseCase Diagram – správa receptů
+* Class Diagram – NakupniSeznam, Sklad
+* UI návrh + imp – nabídkové menu
+* Implementace - třídy NakupniSeznam, Sklad
 
 **Markéta Halíková**
-UseCase Diagram – správa skladu
-Class Diagram – Surovina
-UI návrh + imp – sklad a správa suroviny ve skladu
-Implementace – třídy Surovina
+* UseCase Diagram – správa skladu
+* Class Diagram – Surovina
+* UI návrh + imp – sklad a správa suroviny ve skladu
+* Implementace – třídy Surovina
 
 **Martin Weisser**
-UseCase Diagram – správa skladu a exportace údajů
-Class Diagram – Recept, Menu
-UI návrh + imp – recepty a přidání suroviny do receptu
-Implementace - třídy Recept, Menu
+* UseCase Diagram – správa skladu a exportace údajů
+* Class Diagram – Recept, Menu
+* UI návrh + imp – recepty a přidání suroviny do receptu
+* Implementace - třídy Recept, Menu
 
 _poznm. rozdělení implementace je předběžné_
 
