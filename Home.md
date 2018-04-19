@@ -67,16 +67,16 @@ Obrazovka Recepty, úvodní obrazovka
 ![Obrazovka recpety](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/1-Recepty.png)
 
 Obrazovka Recepty - vyskakovací okno přidat recept
-![Obrazovka recpety pridat](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/2-Recepty_pr%CC%8Cidat.png)
+![Obrazovka recpety pridat](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/2-Recept_pr%CC%8Cidat.png)
 
 Obrazovka Recepty - vyskakovací okno upravit recept
-![Obrazovka recepty pridat](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/3-Recepty_upravit.png)
+![Obrazovka recepty pridat](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/3-Recept_upravit.png)
 
 Obrazovka Sklad
 ![Obrazovka sklad](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/4-Sklad.png)
 
 Obrazovka Sklad - vyskakovací okna
-![Obrazovka sklad 2](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/5-Sklad_okna.png)
+![Obrazovka sklad 2](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/4-Sklad_vys_okna.png)
 
 Obrazovka Menu
 ![Obrazovka menu](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/6-Menu.png)
