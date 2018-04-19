@@ -1,6 +1,6 @@
 ## Semestrální úloha – Vedení kuchyně
 
-##_ Název:_ MaKitch
+## _ Název:_ MaKitch
  
 ![kuchař_logo.png](https://github.com/MarketaHalikova/vedeniKuchyne/blob/master/images/kuchar%CC%8C_logo.png)
 
